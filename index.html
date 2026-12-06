@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CinéPass - Inscription</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+
+      <h1>🎬 CinéPass</h1>
+      <p>Inscription au Club de Cinéma - Saison 2025</p>
+
+    </header>
+
+    <form class="content" action="/inscription" method="post" enctype="multipart/form-data">
+      <div class="info-box">💡 Rejoignez notre club et profitez de tarifs réduits, d'avant-premières exclusives et de rencontres avec des réalisateurs !</div>
+
+      <section class="section">
+        <h2>👤 Informations personnelles</h2>
+        <div class="row">
+          <div class="group">
+
+            <label for="prenom">Prénom :</label>
+            <input type="text" id="prenom" name="prenom" placeholder="Ex: Ahmed" required>
+
+          </div>
+          <div class="group">
+
+            <label for="nom">Nom :</label>
+            <input type="text" id="nom" name="nom" placeholder="Ex: Bensalem" required>
+
+          </div>
+        </div>
+        <div class="group">
+
+          <label for="email">Adresse email :</label>
+          <input type="email" id="email" name="email" placeholder="votre.email@exemple.com" required>
+
+        </div>
+        <div class="group">
+
+          <label for="password">Mot de passe (compte en ligne) :</label>
+          <input type="password" id="password" name="password" placeholder="Minimum 8 caractères" minlength="8" required>
+
+        </div>
+        <div class="row">
+          <div class="group">
+
+            <label for="tel">Téléphone :</label>
+            <input type="tel" id="tel" name="telephone" placeholder="0555123456" pattern="0[5-7][0-9]{8}">
+
+          </div>
+          <div class="group">
+
+            <label for="naissance">Date de naissance :</label>
+            <input type="date" id="naissance" name="date_naissance">
+
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>🎫 Formule d'abonnement</h2>
+        <fieldset>
+
+          <legend>Choisissez votre formule :</legend>
+          <label class="option"><input type="radio" name="formule" value="basique" checked> 🥉 Basique - 4 séances/mois (2000 DA/mois)</label>
+          <label class="option"><input type="radio" name="formule" value="premium"> 🥈 Premium - 10 séances/mois (4500 DA/mois)</label>
+          <label class="option"><input type="radio" name="formule" value="illimite"> 🥇 Illimité - Séances illimitées (7000 DA/mois)</label>
+
+        </fieldset>
+        <div class="row">
+          <div class="group">
+
+            <label for="debut">Date de début souhaité :</label>
+            <input type="month" id="debut" name="date_debut">
+
+          </div>
+          <div class="group">
+
+            <label for="duree">Durée d'engagement :</label>
+            <select id="duree" name="duree">
+              <option value="">-- Sélectionner --</option>
+              <option value="3">3 Mois</option>
+              <option value="6">6 Mois (-5%)</option>
+              <option value="12">12 Mois (-10%)</option>
+            </select>
+
+          </div>
+        </div>
+        <div class="group">
+
+          <label for="accompagnants">Nombre d'accompagnants habituels :</label>
+          <input type="number" id="accompagnants" name="accompagnants" value="0" min="0" step="1">
+
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>🎥 Vos préférences cinématographiques</h2>
+
+        <fieldset>
+
+          <legend>Genres de films préférés :</legend>
+          <label class="option"><input type="checkbox" name="genres" value="action"> 💥 Action / Aventure</label>
+          <label class="option"><input type="checkbox" name="genres" value="comedie"> 😄 Comédie</label>
+          <label class="option"><input type="checkbox" name="genres" value="drame"> 🎭 Drame</label>
+          <label class="option"><input type="checkbox" name="genres" value="horreur"> 👻 Horreur / Thriller</label>
+          <label class="option"><input type="checkbox" name="genres" value="scifi"> 🚀 Science-fiction</label>
+          <label class="option"><input type="checkbox" name="genres" value="romance"> ❤️ Romance</label>
+          <label class="option"><input type="checkbox" name="genres" value="documentaire"> 📼 Documentaire</label>
+
+        </fieldset>
+        <div class="group">
+
+          <label for="langues">Langues de films (maintenir Ctrl/Cmd pour sélection multiple) :</label>
+          <select id="langues" name="langues" multiple size="5">
+            <option value="ar">العربية (Arabe)</option>
+            <option value="fr" selected>Français</option>
+            <option value="en">English</option>
+            <option value="es">Español</option>
+            <option value="autre">Autre</option>
+          </select>
+
+        </div>
+        <div class="group">
+
+          <label for="realisateur">Réalisateur préféré (recherche) :</label>
+          <input type="search" id="realisateur" name="realisateur" placeholder="Ex: Hitchcock, Kubrick, Tarantino...">
+
+        </div>
+        <div class="group">
+
+          <label for="site">Site ou blog cinéma que vous suivez :</label>
+          <input type="url" id="site" name="site" placeholder="https://exemple.com">
+
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>📅 Disponibilités et préférences</h2>
+        <div class="row">
+          <div class="group">
+
+            <label for="semaine">Semaine préférée :</label>
+            <input type="week" id="semaine" name="semaine">
+
+          </div>
+          <div class="group">
+
+            <label for="horaire">Horaire préféré :</label>
+            <input type="time" id="horaire" name="horaire">
+
+          </div>
+        </div>
+        <div class="group">
+
+          <label for="seance">Première séance souhaitée :</label>
+          <input type="datetime-local" id="seance" name="premiere_seance">
+
+        </div>
+        <div class="group">
+
+          <label for="frequence">À quelle fréquence allez-vous au cinéma actuellement ?</label>
+
+          <div class="range-row">
+
+            <input type="range" id="frequence" name="frequence" min="0" max="20" value="4"
+                   oninput="document.getElementById('freq-val').textContent = this.value">
+            <span class="badge" id="freq-val">4</span>
+            <span>fois/mois</span>
+
+          </div>
+        </div>
+        <div class="group">
+
+          <label for="couleur">Couleur de votre carte de membre :</label>
+          <input type="color" id="couleur" name="couleur" value="#e8434f">
+
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>📎 Documents et informations complémentaires</h2>
+        <div class="group">
+
+          <label for="photo">Photo d'identité (pour la carte) :</label>
+          <input type="file" id="photo" name="photo" class="dropzone" accept="image/*">
+
+        </div>
+        <div class="group">
+
+          <label for="justificatif">Justificatif étudiant (optionnel, -20% sur l'abonnement) :</label>
+          <input type="file" id="justificatif" name="justificatif" class="dropzone" accept=".pdf,.jpg,.jpeg,.png">
+
+        </div>
+        <div class="group">
+
+          <label for="passion">Parlez-nous de votre passion pour le cinéma :</label>
+          <textarea id="passion" name="passion" rows="6" placeholder="Quel est votre film préféré ? Pourquoi aimez-vous le cinéma ? Des suggestions pour le club ?"></textarea>
+        </div>
+        
+        <input type="hidden" name="parrainage" value="AUTO">
+        <small>Code de parrainage appliqué automatiquement</small>
+      </section>
+
+      <div class="submit-wrap">
+        <button type="submit">🎬 Rejoindre CinéPass</button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
